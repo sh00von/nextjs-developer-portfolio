@@ -18,11 +18,11 @@ const COMMAND_ITEMS: CommandItemData[] = [
   // Quick Actions & Downloads
   {
     id: "action-resume",
-    title: "Download Resume (PDF)",
+    title: "View Resume / CV",
     subtitle: "Md Minaruzzaman Shovon's CV • Software Engineer & Security Researcher",
     category: "Navigation",
     badge: "PDF",
-    target: "/resume.pdf",
+    target: "https://shareyour.cv/shovon",
   },
   // Navigation
   {
@@ -257,11 +257,11 @@ const COMMAND_ITEMS: CommandItemData[] = [
   },
   {
     id: "act-resume",
-    title: "Download Resume / CV (PDF)",
-    subtitle: "/resume.pdf",
+    title: "View Resume / CV",
+    subtitle: "shareyour.cv/shovon",
     category: "Quick Actions",
     badge: "PDF",
-    target: "/resume.pdf",
+    target: "https://shareyour.cv/shovon",
     isExternal: true,
   },
   {
