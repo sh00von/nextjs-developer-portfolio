@@ -20,10 +20,9 @@ const defaultNavItems: NavItem[] = [
 ];
 
 const RESUME_PROPS = {
-  href: "/resume.pdf",
+  href: "https://shareyour.cv/shovon",
   target: "_blank",
   rel: "noopener noreferrer",
-  download: "Md_Minaruzzaman_Shovon_Resume.pdf",
 } as const;
 
 export function Navigation({
