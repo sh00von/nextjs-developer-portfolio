@@ -11,10 +11,9 @@ import { GalleryImage } from "./GalleryLightbox";
 import { ArrowRightIcon, ArrowUpRight } from "./SocialIcons";
 
 const RESUME_PROPS = {
-  href: "/resume.pdf",
+  href: "https://shareyour.cv/shovon",
   target: "_blank",
   rel: "noopener noreferrer",
-  download: "Md_Minaruzzaman_Shovon_Resume.pdf",
 } as const;
 
 const isExternal = (href: string) => href.startsWith("http");
