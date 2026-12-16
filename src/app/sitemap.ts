@@ -51,6 +51,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${SITE_URL}/projects/shareyourcv`,
+      lastModified: new Date("2026-12-16"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE_URL}/bwdb-polders`,
       lastModified: new Date(),
       changeFrequency: "monthly",
