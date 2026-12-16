@@ -207,7 +207,7 @@ export const projects: Project[] = [
     image: "https://www.shareyour.cv/opengraph-image",
     categories: ["Full Stack"] satisfies ProjectCategory[],
     tags: ["Next.js", "Supabase"],
-    link: "https://www.shareyour.cv/",
+    link: "/projects/shareyourcv",
   },
 ] as const;
 
