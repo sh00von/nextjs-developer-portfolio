@@ -198,4 +198,16 @@ export const projects: Project[] = [
     tags: ["Next.js", "WordPress", "Headless CMS"],
     link: "https://next-wordpress-starter-kappa.vercel.app/",
   },
+  {
+    id: "shareyourcv",
+    num: "17",
+    title: "ShareYourCV",
+    description:
+      "Share your CV with one trackable link and know the moment HR opens it.",
+    image: "https://www.shareyour.cv/opengraph-image",
+    categories: ["Full Stack"] satisfies ProjectCategory[],
+    tags: ["Next.js", "Supabase"],
+    link: "https://www.shareyour.cv/",
+  },
 ] as const;
+
