@@ -191,7 +191,7 @@ Source: LinkedIn · Device: Mobile · City: Dhaka`}</code>
                 shareyour.cv
               </a>
             </li>
-            <li>Built with Next.js, Supabase and TypeScript.</li>
+            <li>Built with Next.js and Supabase.</li>
           </ul>
         </section>
       </main>
